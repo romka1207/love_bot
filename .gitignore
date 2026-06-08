@@ -1,0 +1,13 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.DS_Store
+data/photos/*
+!data/photos/.gitkeep
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
